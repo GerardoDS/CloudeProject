@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pádel Club | La Cancha</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__logo">LA CANCHA</div>
+    <ul class="nav__links">
+      <li><a href="#sobre">Nosotros</a></li>
+      <li><a href="#canchas">Canchas</a></li>
+      <li><a href="#horarios">Horarios</a></li>
+      <li><a href="#reservar">Reservar</a></li>
+      <li><a href="#mis-reservas">Mis Reservas</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a href="#reservar" class="btn btn--nav">Reservar</a>
+    <button class="nav__burger" id="burger" aria-label="Menú">&#9776;</button>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero__noise"></div>
+    <div class="hero__content">
+      <p class="hero__tag">· Club de Pádel ·</p>
+      <h1 class="hero__title">JUEGA.<br>COMPITE.<br>VIVE.</h1>
+      <p class="hero__sub">Las mejores canchas de pádel de la ciudad, con luz LED y vestuarios premium.</p>
+      <div class="hero__ctas">
+        <a href="#reservar" class="btn btn--primary">Reservar cancha</a>
+        <a href="#canchas" class="btn btn--ghost">Ver instalaciones</a>
+      </div>
+    </div>
+    <div class="hero__ball" aria-hidden="true"></div>
+  </header>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stat"><span class="stat__num" data-target="8">0</span><span class="stat__label">Canchas</span></div>
+    <div class="stat"><span class="stat__num" data-target="1200">0</span><span class="stat__label">Socios</span></div>
+    <div class="stat"><span class="stat__num" data-target="15">0</span><span class="stat__label">Años de experiencia</span></div>
+    <div class="stat"><span class="stat__num" data-target="98">0</span><span class="stat__label">% Satisfacción</span></div>
+  </section>
+
+  <!-- SOBRE NOSOTROS -->
+  <section class="sobre" id="sobre">
+    <div class="sobre__img">
+      <div class="sobre__img-block"></div>
+    </div>
+    <div class="sobre__text">
+      <p class="section-tag">Sobre nosotros</p>
+      <h2 class="section-title">Más que un club,<br>una comunidad.</h2>
+      <p>En <strong>La Cancha</strong> creemos que el pádel es pasión, amistad y superación. Desde 2009 ofrecemos instalaciones de primer nivel para jugadores de todos los niveles.</p>
+      <ul class="sobre__list">
+        <li>✓ Canchas indoor y outdoor</li>
+        <li>✓ Clases con profesores certificados</li>
+        <li>✓ Torneos mensuales</li>
+        <li>✓ Tienda y alquiler de material</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CANCHAS -->
+  <section class="canchas" id="canchas">
+    <p class="section-tag center">Instalaciones</p>
+    <h2 class="section-title center">Nuestras Canchas</h2>
+    <div class="canchas__grid">
+      <div class="cancha-card">
+        <div class="cancha-card__img cancha-card__img--1"></div>
+        <div class="cancha-card__body">
+          <h3>Canchas Indoor</h3>
+          <p>4 canchas climatizadas con iluminación LED de alta potencia. Disponibles todo el año.</p>
+          <span class="cancha-card__badge">4 disponibles</span>
+        </div>
+      </div>
+      <div class="cancha-card cancha-card--featured">
+        <div class="cancha-card__img cancha-card__img--2"></div>
+        <div class="cancha-card__body">
+          <h3>Cancha Central</h3>
+          <p>Nuestra cancha estrella con gradas para 200 espectadores. Sede de todos los torneos oficiales.</p>
+          <span class="cancha-card__badge">Premium</span>
+        </div>
+      </div>
+      <div class="cancha-card">
+        <div class="cancha-card__img cancha-card__img--3"></div>
+        <div class="cancha-card__body">
+          <h3>Canchas Outdoor</h3>
+          <p>3 canchas al aire libre con césped artificial de última generación.</p>
+          <span class="cancha-card__badge">3 disponibles</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HORARIOS -->
+  <section class="horarios" id="horarios">
+    <p class="section-tag center">Horarios</p>
+    <h2 class="section-title center">Estamos Abiertos</h2>
+    <div class="horarios__tabla">
+      <div class="horario-row horario-row--head">
+        <span>Día</span><span>Apertura</span><span>Cierre</span>
+      </div>
+      <div class="horario-row"><span>Lunes – Viernes</span><span>07:00</span><span>23:00</span></div>
+      <div class="horario-row"><span>Sábado</span><span>08:00</span><span>22:00</span></div>
+      <div class="horario-row"><span>Domingo</span><span>09:00</span><span>20:00</span></div>
+      <div class="horario-row"><span>Festivos</span><span>10:00</span><span>18:00</span></div>
+    </div>
+  </section>
+
+  <!-- RESERVAR -->
+  <section class="reservar" id="reservar">
+    <p class="section-tag center">Reservas</p>
+    <h2 class="section-title center">Reserva tu Cancha</h2>
+    <div class="reservar__form-wrap">
+      <div class="reservar__form">
+        <div class="form-group">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" placeholder="Tu nombre completo"/>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="tu@email.com"/>
+        </div>
+        <div class="form-group">
+          <label for="fecha">Fecha</label>
+          <input type="date" id="fecha"/>
+        </div>
+        <div class="form-group">
+          <label for="cancha">Cancha</label>
+          <select id="cancha">
+            <option value="">Selecciona una cancha</option>
+            <option value="Indoor 1">Indoor 1</option>
+            <option value="Indoor 2">Indoor 2</option>
+            <option value="Indoor 3">Indoor 3</option>
+            <option value="Indoor 4">Indoor 4</option>
+            <option value="Cancha Central">Cancha Central</option>
+            <option value="Outdoor 1">Outdoor 1</option>
+            <option value="Outdoor 2">Outdoor 2</option>
+            <option value="Outdoor 3">Outdoor 3</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="hora">Hora</label>
+          <select id="hora">
+            <option value="">Selecciona un horario</option>
+            <option>07:00 – 08:00</option>
+            <option>08:00 – 09:00</option>
+            <option>09:00 – 10:00</option>
+            <option>10:00 – 11:00</option>
+            <option>11:00 – 12:00</option>
+            <option>16:00 – 17:00</option>
+            <option>17:00 – 18:00</option>
+            <option>18:00 – 19:00</option>
+            <option>19:00 – 20:00</option>
+            <option>20:00 – 21:00</option>
+            <option>21:00 – 22:00</option>
+          </select>
+        </div>
+        <button class="btn btn--primary btn--full" id="btnReservar">Confirmar Reserva</button>
+        <div class="form-msg" id="formMsg"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MIS RESERVAS -->
+  <section class="mis-reservas" id="mis-reservas">
+    <div class="mis-reservas__header">
+      <div>
+        <p class="section-tag">Panel de gestión</p>
+        <h2 class="section-title">Mis Reservas <span class="reservas-count" id="reservasCounter">0</span></h2>
+      </div>
+      <button class="btn btn--ghost btn--danger" id="btnLimpiarReservas">🗑 Limpiar todo</button>
+    </div>
+
+    <div class="reservas-table-wrap">
+      <table class="reservas-table">
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Email</th>
+            <th>Fecha</th>
+            <th>Cancha</th>
+            <th>Hora</th>
+            <th>Reservado el</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="reservasTbody"></tbody>
+      </table>
+
+      <div class="reservas-empty" id="reservasEmpty">
+        <span>🎾</span>
+        <p>Aún no hay reservas guardadas.</p>
+        <a href="#reservar" class="btn btn--primary">Hacer una reserva</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contacto" id="contacto">
+    <div class="contacto__info">
+      <p class="section-tag">Contacto</p>
+      <h2 class="section-title">¿Dónde Estamos?</h2>
+      <p>📍 Av. del Pádel 42, Ciudad</p>
+      <p>📞 +34 912 345 678</p>
+      <p>✉️ hola@lacancha.com</p>
+    </div>
+    <!-- añade botones de redes sociales -->
+    <div class="contacto__socials">
+      <a href="https://instagram.com" class="social-btn social-btn--instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://facebook.com" class="social-btn social-btn--facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://wa.me/" class="social-btn social-btn--whatsapp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    </div>
+        <div class="contacto__map">
+      <div class="map-placeholder">
+        <span>🗺️ Mapa interactivo</span>
+        <small>Intégra Google Maps aquí</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__logo">LA CANCHA</div>
+    <p>© 2025 La Cancha · Club de Pádel · Todos los derechos reservados</p>
+    <div class="footer__socials">
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">WhatsApp</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
